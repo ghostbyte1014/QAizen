@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Build & packaging outputs
+dist/
+dist-electron/
+release/
+out/
+coverage/
+*.tsbuildinfo
+
+# Local QAizen runtime data, caches & logs
+.qaizen-data/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Environment, private keys & recovery keys
+.env
+.env.*
+dev-keys/
+*.pem
+*.key
+QAizen-Recovery-Key_*.txt
+
+# Local PDFs & unnecessary / draft documentation files
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+QAizen_Documentation.md
+Daily_Achievements_Log.md
+QAizen_Terms_and_Copyright.md
+QAizen_Tutorial_Guide.md
+scratch/
+tmp/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

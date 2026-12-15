@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E2547"/><stop offset="1" stop-color="#0E1127"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC25A"/><stop offset="1" stop-color="#F08A24"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g transform="rotate(59.6 256 256)" fill="none" stroke-linecap="round">
+    <circle cx="256" cy="256" r="136" stroke="#F4E9D3" stroke-width="34" stroke-dasharray="140 689.4"/>
+    <circle cx="256" cy="256" r="136" stroke="#F4E9D3" stroke-width="34" stroke-dasharray="140 689.4" stroke-dashoffset="-207.4" opacity=".92"/>
+    <circle cx="256" cy="256" r="136" stroke="#F4E9D3" stroke-width="34" stroke-dasharray="140 689.4" stroke-dashoffset="-414.7" opacity=".92"/>
+    <circle cx="256" cy="256" r="136" stroke="url(#amber)" stroke-width="34" stroke-dasharray="140 689.4" stroke-dashoffset="-622.1"/>
+  </g>
+  <polyline points="196,262 238,304 318,212" fill="none" stroke="#F4E9D3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
